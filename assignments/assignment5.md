@@ -15,9 +15,9 @@
 Your CI/CD pipeline must:
 
 * Include separate linting, testing, building, and deployment stages.
-* Run a linting job before the build stage. This may be a simple placeholder or
+* Run a linting job after the build stage. This may be a simple placeholder or
   syntax check.
-* Run a testing job before the build stage. This may be a simple placeholder or
+* Run a testing job after the build stage. This may be a simple placeholder or
   basic test command.
 * Build a container image for the web application.
 * Only publish or retag the image as `latest` during the deployment stage if the
